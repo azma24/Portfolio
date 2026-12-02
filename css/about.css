@@ -159,7 +159,7 @@ main {
 }
 
 .skill-img img {
-  opacity: 0.2;
+  opacity: 0.5;
 }
 
 @media (max-width: 768px) {
